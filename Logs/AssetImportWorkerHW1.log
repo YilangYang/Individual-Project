@@ -1,0 +1,779 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-PC" at "2026-12-22T21:26:54.8516282Z"
+Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'zh' Physical Memory: 32590 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-22T21:26:54Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 23936, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              7e8534b585964ac087e8d55e151b2377
+  Correlation Id:          1801d5fcec29999740cf0677070790f3
+  External correlation Id: 7954465828789763833
+  Machine Id:              qAUmJwRdkPseiJv0dXCRGfsbbJg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-PC" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-PC-notifications" at "2026-12-22T21:26:54.9025881Z"
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+E:\Unity\Hub\6000.5.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW1
+-projectPath
+C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project
+-logFile
+Logs/AssetImportWorkerHW1.log
+-srvPort
+56441
+-parentPid
+27300
+-analyticsCloudUserId
+5774142022847
+-analyticsCloudProjectId
+89ad2a2e-0b6d-4fec-87b8-ab29c12e15b2
+-analyticsLocalProjectId
+8f4225fc78c5aaf408ac96ef7a56e183
+-licensingIpc
+LicenseClient-PC
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+9
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project
+C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [31176]  Target information:
+
+Player connection [31176]  * "[IP] 100.65.112.158 [Port] 0 [Flags] 2 [Guid] 2326652358 [EditorId] 2326652358 [Version] 1048832 [Id] WindowsEditor(7,SK-20260904EYVR) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31176] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31176] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 7.80 ms, found 4 plugins.
+Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
+[Subsystems] Discovering subsystems at path E:/Unity/Hub/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 5060 Ti (ID=0x2d04)
+    Vendor:          NVIDIA
+    VRAM:            7891 MB
+    App VRAM Budget: 7123 MB
+    Driver:          32.0.16.1692
+Initialize mono
+Mono path[0] = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/Managed'
+Mono path[1] = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56680
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: E:/Unity/Hub/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002110 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.300 seconds
+Domain Reload Profiling: 758ms
+	BeginReloadAssembly (110ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (276ms)
+		LoadAssemblies (108ms)
+		AnalyzeDomain (188ms)
+			TypeCache.Refresh (186ms)
+				TypeCache.ScanAssembly (164ms)
+	FinalizeReload (302ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (71ms)
+			ProcessInitializeOnLoadAttributes (79ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5774142022847-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 3: URL rejected: Malformed input to a URL function
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.08 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.597 seconds
+Domain Reload Profiling: 1412ms
+	BeginReloadAssembly (169ms)
+		DisableScriptedObjects (4ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (540ms)
+		LoadAssemblies (326ms)
+		AnalyzeDomain (214ms)
+			TypeCache.Refresh (139ms)
+				TypeCache.ScanAssembly (127ms)
+			BuildScriptInfoCaches (64ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (598ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (68ms)
+			ProcessInitializeOnLoadAttributes (245ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (3ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 6822 unused Assets / (6.7 MB). Loaded Objects now: 7661.
+Memory consumption went from 329.4 MB to 322.7 MB.
+Total: 7.072500 ms (FindLiveObjects: 0.432900 ms CreateObjectMapping: 1.238500 ms MarkObjects: 3.545200 ms  DeleteObjects: 1.853900 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.1904694Z
+  Time since last request: 21463.99366430000009 seconds.
+  importAddress: GUID: 1a3f800431381b249bed41860623db54 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_wood_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1a3f800431381b249bed41860623db54 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_wood_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1a3f800431381b249bed41860623db54' -> (Import Result ID: '30cf578306ceab963d315d60353b12bf') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e5d8021ce3d066c34dd695e4bdcbc918 DependenciesID=324d17f02a5d92b0e5a4b24d26c3b6d2 StaticDependenciesID=96070ca9f938abf2b9628a85d48c3bc3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.2683566Z
+  Time since last request: 0.0011209 seconds.
+  importAddress: GUID: 8cb4a370d3a25a34bb46035ae151a7ec - Path: Assets/Au/kenney_impact-sounds/Audio/impactBell_heavy_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8cb4a370d3a25a34bb46035ae151a7ec - Path: Assets/Au/kenney_impact-sounds/Audio/impactBell_heavy_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8cb4a370d3a25a34bb46035ae151a7ec' -> (Import Result ID: '013a493502d4804ec42c629ee1756e41') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23c9d40d1ce31db11b6fb9d65bfa16a8 DependenciesID=eb1d6d73fe0181a60b47bfabb6255f45 StaticDependenciesID=f74cc0c2a12e0ec23f943f0f41b888b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.2841615Z
+  Time since last request: 0.0013366 seconds.
+  importAddress: GUID: ed164710e2834e542a40350c3c021a4a - Path: Assets/Au/kenney_impact-sounds/License.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ed164710e2834e542a40350c3c021a4a - Path: Assets/Au/kenney_impact-sounds/License.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ed164710e2834e542a40350c3c021a4a' -> (Import Result ID: '6ebc74f0dccded82862bf111a3fae685') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17af29b569863fd6918bf36c9fccbb18 DependenciesID=2ccbe77f38719e956780eec4fd6c8c48 StaticDependenciesID=6b529d97e2daa1b18c8c1e0d1ecfe10e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.300896Z
+  Time since last request: 0.0017715 seconds.
+  importAddress: GUID: f9a09794e9642db4297f2f34a835b9f1 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMetal_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f9a09794e9642db4297f2f34a835b9f1 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMetal_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f9a09794e9642db4297f2f34a835b9f1' -> (Import Result ID: '139778df8ccaef2121eaea26904c7004') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bcee6ad29525cd232bc1864546e95727 DependenciesID=49e5c5d90d08aceabedc04f5a122c24c StaticDependenciesID=44bbc451cfd749bea8bdbd44e8ffe80b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.317618Z
+  Time since last request: 0.0015518 seconds.
+  importAddress: GUID: 5917e9722396fb844906cd3f5542fdf5 - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_heavy_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5917e9722396fb844906cd3f5542fdf5 - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_heavy_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5917e9722396fb844906cd3f5542fdf5' -> (Import Result ID: '05a20c8af4d7a45a4082093785b2a4a1') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b5618c10950c439381b1cfd382c84c7 DependenciesID=64dfd58003959f495bf29e2fa77057a2 StaticDependenciesID=cb6f1b2cd2513b89207e55aee5990a5b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.3307862Z
+  Time since last request: 0.001426 seconds.
+  importAddress: GUID: 00df95b2695b53342bc702faa7b9d2d8 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMining_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 00df95b2695b53342bc702faa7b9d2d8 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMining_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 00df95b2695b53342bc702faa7b9d2d8' -> (Import Result ID: '95e3c915e409f42f6192ed73e591c94c') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d013cea0ec822278d8e11d6081080f0e DependenciesID=9d062678cbc5477eaa623784e8ebe047 StaticDependenciesID=e552ccea2ea3e38d537ef4fdf4e47bdf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.3446282Z
+  Time since last request: 0.0015764 seconds.
+  importAddress: GUID: e52f86c28abb3d9448ab0dcad816e939 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_grass_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e52f86c28abb3d9448ab0dcad816e939 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_grass_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e52f86c28abb3d9448ab0dcad816e939' -> (Import Result ID: '47236bc496d85db64739529f053ca66b') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc90a052ad9c37b57880a4d8e32b9cb0 DependenciesID=226c713f8a748735956bc5ed70926ddb StaticDependenciesID=fd41e48987537856d215483a63f7238c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.3575767Z
+  Time since last request: 0.0014792 seconds.
+  importAddress: GUID: 990db1514b3454440864ccabc193eb17 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 990db1514b3454440864ccabc193eb17 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 990db1514b3454440864ccabc193eb17' -> (Import Result ID: '755e46a845015c9d4c09b87f6963332a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=643cf049611538afde7a758b96d02b9c DependenciesID=5ab16044b9a9efc461211059461c80eb StaticDependenciesID=bfb703641b449d91a66fe681d725f9c8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.3726125Z
+  Time since last request: 0.0019835 seconds.
+  importAddress: GUID: 2a71c1f6f61550a4ebc202834285e33f - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2a71c1f6f61550a4ebc202834285e33f - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2a71c1f6f61550a4ebc202834285e33f' -> (Import Result ID: '972e5a1ca11bac6ac7f5d3f758ca12f4') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d453283098ff198678e4a9fda902b4a DependenciesID=f7cefe7d06f5fae49a78e111d211b042 StaticDependenciesID=fab6ce08a37e0714615fbcc11baa1b0e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.3874284Z
+  Time since last request: 0.0014921 seconds.
+  importAddress: GUID: 4faa15368853e1e4eab39a72a38e1e99 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_light_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4faa15368853e1e4eab39a72a38e1e99 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_light_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4faa15368853e1e4eab39a72a38e1e99' -> (Import Result ID: '44080f021873c7ccb44fddc55315d1cd') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b7372d25f1cc9f59fbe5150312571f7 DependenciesID=76f651ce14be3575fc9ecc1fb125c3fa StaticDependenciesID=4bf8669ce91162224e8ecb31e6c79883 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.401535Z
+  Time since last request: 0.0024054 seconds.
+  importAddress: GUID: aa946da646a3b3f4d97210b3f0f46275 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_heavy_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aa946da646a3b3f4d97210b3f0f46275 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_heavy_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aa946da646a3b3f4d97210b3f0f46275' -> (Import Result ID: '08d4590e09769b3868e9e0be249c1285') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=776328a0919c188460cb3e7623e48316 DependenciesID=ff1cfe7b742340f4395f886d61b87b4f StaticDependenciesID=c6da02fe6c9499c155b2f0f1037da666 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4141056Z
+  Time since last request: 0.0011831 seconds.
+  importAddress: GUID: e71ffa862a96a3b4e94a4ace1ac4f0e8 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e71ffa862a96a3b4e94a4ace1ac4f0e8 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e71ffa862a96a3b4e94a4ace1ac4f0e8' -> (Import Result ID: 'a9c5a89ed8d838496b7986a1bd1a5d3c') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d609ea558dfcb0bdcf10b4283dacf33b DependenciesID=a69529ba29187d19541d16b021b06d36 StaticDependenciesID=498fb536b59a7320324d29d114081152 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4270134Z
+  Time since last request: 0.001433 seconds.
+  importAddress: GUID: b93848f445b2aa54aabba70a6ee997bf - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b93848f445b2aa54aabba70a6ee997bf - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b93848f445b2aa54aabba70a6ee997bf' -> (Import Result ID: 'f1c835dd9ebf84f4dff7f2acd6ca26e0') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a742150907595fc432de0de1d2105b9f DependenciesID=1ca86144977b1e8d0af26eb0609ab04d StaticDependenciesID=b91bba52f1985ba6e56faf0dbf82f7f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4398545Z
+  Time since last request: 0.0013278 seconds.
+  importAddress: GUID: f57759b1262f5444ba88d41e4cc75b02 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_grass_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f57759b1262f5444ba88d41e4cc75b02 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_grass_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f57759b1262f5444ba88d41e4cc75b02' -> (Import Result ID: '62b01fb97dece2c12b0880849e32c3f0') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21f33c05163473379a7399c59bdad085 DependenciesID=693f06031e6eafb14fab2bdd70d083c1 StaticDependenciesID=2f44d8b23d34cf553366d8629d9b99a9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4545751Z
+  Time since last request: 0.0015066 seconds.
+  importAddress: GUID: b65fe2466955e2f45b20250b69438bc4 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_heavy_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b65fe2466955e2f45b20250b69438bc4 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_heavy_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b65fe2466955e2f45b20250b69438bc4' -> (Import Result ID: '4f0a04721b0f967d6f7f3e9e5bce142f') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=645e1d184b80578178c7979577e13fd6 DependenciesID=17d116570c22b870df71ad33364f4995 StaticDependenciesID=c77ca86f07f13c4eaaeeba39ac029c60 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4672268Z
+  Time since last request: 0.0013069 seconds.
+  importAddress: GUID: 104867d6e3de5004b8511478e11d3c36 - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 104867d6e3de5004b8511478e11d3c36 - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_medium_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 104867d6e3de5004b8511478e11d3c36' -> (Import Result ID: 'c914f0dbf59831a14ce2e273f4b17564') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f22f0636f78cf692f9d68fc55496d09 DependenciesID=34540e25b050d8da98521b268e41f7fa StaticDependenciesID=157c560e4ad3900e23a4290f85ff2e58 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4799102Z
+  Time since last request: 0.0013953 seconds.
+  importAddress: GUID: ba85bc96666d25f4d8bc29a29d10ee97 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ba85bc96666d25f4d8bc29a29d10ee97 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ba85bc96666d25f4d8bc29a29d10ee97' -> (Import Result ID: 'd4044243c9c33b28472f3c0710540b22') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=823d81187b44df123deced8a7981368f DependenciesID=a8b6ce492a4847ce03fed04317c7de57 StaticDependenciesID=215a4c1f593b0624643e711beb2f167a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.4922627Z
+  Time since last request: 0.0013608 seconds.
+  importAddress: GUID: f3f773e25426c0b46a5bde40c6cae1fb - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f3f773e25426c0b46a5bde40c6cae1fb - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f3f773e25426c0b46a5bde40c6cae1fb' -> (Import Result ID: '8be68872278a64afa6c59c2d59d90d4d') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73a74c42d429d020ff18ee2d5b17bf38 DependenciesID=093acad8e399102642566548bf2d86f1 StaticDependenciesID=73984d676991fac2add1618e8b094772 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5050395Z
+  Time since last request: 0.0017208 seconds.
+  importAddress: GUID: 4c9d79263ea89d14592de4cebb23f2df - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_carpet_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4c9d79263ea89d14592de4cebb23f2df - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_carpet_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4c9d79263ea89d14592de4cebb23f2df' -> (Import Result ID: 'fe70223c94c0c617d4add7d6d5a36987') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7fadadc46ffd70c18c6026122b55fd0 DependenciesID=10197ae589e1ad88e6d3314619876f2b StaticDependenciesID=c103612f8f4ed8efcb991c9b39c038c7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5184462Z
+  Time since last request: 0.000932 seconds.
+  importAddress: GUID: 90b65b00acea0014e92b57c2b11f6747 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlank_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 90b65b00acea0014e92b57c2b11f6747 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlank_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 90b65b00acea0014e92b57c2b11f6747' -> (Import Result ID: '0e6507a90548bcaed1687aea8e6214f4') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c61b85c4b7d665834c35e3b1aee96818 DependenciesID=cf9138fce0090935be311c17d8c3494c StaticDependenciesID=8f891c0e7998411799d93894dc10ff5f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5298689Z
+  Time since last request: 0.0010445 seconds.
+  importAddress: GUID: d08bb675fd49a2c45b505d1df3b6ee17 - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_light_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d08bb675fd49a2c45b505d1df3b6ee17 - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_light_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d08bb675fd49a2c45b505d1df3b6ee17' -> (Import Result ID: 'db4c3971c779e675ebadb4b63c00523e') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84617a282e4db58f66fff0041e97a50c DependenciesID=c9eebc2af5319680e70d6168e5976068 StaticDependenciesID=b91a5db4f6dd41ae9fe18601eda4ab78 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.541337Z
+  Time since last request: 0.0008126 seconds.
+  importAddress: GUID: ebdcf09056468d442a7651679d363101 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMining_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ebdcf09056468d442a7651679d363101 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMining_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ebdcf09056468d442a7651679d363101' -> (Import Result ID: '20b2e60327058ba7de8b93387d76e66b') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39974bca40d6b84de578c53302c2e7b3 DependenciesID=932425339168313a82535a497aabf943 StaticDependenciesID=ad92154c1298140b218eb07a8159dcd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5525271Z
+  Time since last request: 0.0007543 seconds.
+  importAddress: GUID: de3ac7f5ea2cf394fbc00e05a716bdd5 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_medium_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: de3ac7f5ea2cf394fbc00e05a716bdd5 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_medium_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: de3ac7f5ea2cf394fbc00e05a716bdd5' -> (Import Result ID: '47825257d537d0aac8c39375e92042f5') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3232f1e9b2970bcdedd8c15b5d1acb6 DependenciesID=701d67fd0fb668ed705e0991948521ae StaticDependenciesID=6d16d725dd934c7327dbda6ed0cede85 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5646403Z
+  Time since last request: 0.0011373 seconds.
+  importAddress: GUID: c1b4c132b3d79a14093f49b614cae9cf - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_carpet_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c1b4c132b3d79a14093f49b614cae9cf - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_carpet_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c1b4c132b3d79a14093f49b614cae9cf' -> (Import Result ID: '5ae5bc6998fd11220675d7aaefb0dc49') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57e157e6b221ed193163e83db714d6ed DependenciesID=d896933a4880a95f9143d39e4b4cfbe3 StaticDependenciesID=826c919f88b77725d66edf3e215d6f23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5795129Z
+  Time since last request: 0.0007598 seconds.
+  importAddress: GUID: d1f1e86226c76874fbb9a62d1c0f4dd8 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d1f1e86226c76874fbb9a62d1c0f4dd8 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d1f1e86226c76874fbb9a62d1c0f4dd8' -> (Import Result ID: '0828708c16153d5786bcb7513e212244') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7fe422070d6165ff68e6aa39e78d49d DependenciesID=5a8ce9c4ec2e7eb0c3fcc76975f3f50f StaticDependenciesID=dfa2a8a0aa6d776a2fb042d3ab090246 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.5935141Z
+  Time since last request: 0.0009601 seconds.
+  importAddress: GUID: 450811b1cc7462b43ae51c6eb28d4025 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_carpet_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 450811b1cc7462b43ae51c6eb28d4025 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_carpet_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 450811b1cc7462b43ae51c6eb28d4025' -> (Import Result ID: '391d006308706309abbe97b270f01238') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d74bab2573646ec310b7a9ae0d5ea05b DependenciesID=40c207e57826da0ecfd61e5c19629d73 StaticDependenciesID=950a5a4de44cca3cf47fd24bdb61c8ef 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.608344Z
+  Time since last request: 0.0014478 seconds.
+  importAddress: GUID: 0ab0e2a1c168caf4fbe4d4ca89612c04 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGeneric_light_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0ab0e2a1c168caf4fbe4d4ca89612c04 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGeneric_light_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0ab0e2a1c168caf4fbe4d4ca89612c04' -> (Import Result ID: 'fc2d80e0614417e19e8446f9b0258a28') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=458dda82cdf8f8b4bf43480f0dcb0abf DependenciesID=1abd06310c6a1457788c9922c572298d StaticDependenciesID=48839c692345fc07f148e5ef06fca7e5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.6209638Z
+  Time since last request: 0.0007334 seconds.
+  importAddress: GUID: fb22fe07f1428fa4aa6370c9e2cf87f6 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fb22fe07f1428fa4aa6370c9e2cf87f6 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fb22fe07f1428fa4aa6370c9e2cf87f6' -> (Import Result ID: 'b3e484d7d6f84b8f7cf101de3531f773') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b8ce3842beb9357dd60d8ae8c07e108 DependenciesID=bf99fe3519a2aeed5f764a63bdbd2a62 StaticDependenciesID=3b66e9d43b4cda05c9b023e3b32c788b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.6334504Z
+  Time since last request: 0.0006289 seconds.
+  importAddress: GUID: 8e20f9fe16330844b85be412f251622d - Path: Assets/Au/kenney_impact-sounds - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8e20f9fe16330844b85be412f251622d - Path: Assets/Au/kenney_impact-sounds - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8e20f9fe16330844b85be412f251622d' -> (Import Result ID: '74d8e4d3fb1fa1620c7060956c64caa9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0afcc4e9fef692bce80b70bfbe95dce9 DependenciesID=843b90b5ad95eb76c845fbf7c44b9f1c StaticDependenciesID=1138991779bc319349f7a17511fab6c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.6907603Z
+  Time since last request: 0.0465393 seconds.
+  importAddress: GUID: 5f4c447c2ce308c4db3bf2f90edf2dc6 - Path: Assets/Au/kenney_impact-sounds/Audio/impactBell_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5f4c447c2ce308c4db3bf2f90edf2dc6 - Path: Assets/Au/kenney_impact-sounds/Audio/impactBell_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5f4c447c2ce308c4db3bf2f90edf2dc6' -> (Import Result ID: '7f1ead6f826b8e74a975444a2ad9d695') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54deacd18ef0109bceb4a1c087b88e80 DependenciesID=043dfd4d95b0ab86607c33651fe07c79 StaticDependenciesID=eafe8c2b1a50558520962bb6ce689e24 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7055362Z
+  Time since last request: 0.0013777 seconds.
+  importAddress: GUID: d1b90ce70c34d2641852ae7d0fcfccbc - Path: Assets/Au/kenney_impact-sounds/Audio/impactTin_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d1b90ce70c34d2641852ae7d0fcfccbc - Path: Assets/Au/kenney_impact-sounds/Audio/impactTin_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d1b90ce70c34d2641852ae7d0fcfccbc' -> (Import Result ID: '88022726957f8853b7a994a91763a44c') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79fc36cdfaba53fb9b4fea21bff0eb89 DependenciesID=848d26148adc51f98646c53c2666b9ce StaticDependenciesID=1ce01387777293470516376b0e6eb3f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7175554Z
+  Time since last request: 0.0009219 seconds.
+  importAddress: GUID: 2e9c1efdc1c378840ba9b8d3a239a9e7 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_light_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2e9c1efdc1c378840ba9b8d3a239a9e7 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_light_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2e9c1efdc1c378840ba9b8d3a239a9e7' -> (Import Result ID: '20c64eb0a14355baa67e23b0b5d9118a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ea2d27beb3dcd804c0e66504d20bb8d1 DependenciesID=9a75e32592b8e5b2e757bfccc466de88 StaticDependenciesID=586368902fe02123dc2a1477bc78dbfa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7317464Z
+  Time since last request: 0.0011589 seconds.
+  importAddress: GUID: 884bc4d84dc2fba4eb17e743d0c7b1f2 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMetal_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 884bc4d84dc2fba4eb17e743d0c7b1f2 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMetal_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 884bc4d84dc2fba4eb17e743d0c7b1f2' -> (Import Result ID: 'cf75ea199480cdbb62c29360c3e66e18') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=880b056e84f7fa90049857aceac4142d DependenciesID=cd83322a1b6382a220a06a60e234e760 StaticDependenciesID=50d86d4eb2ead94c6dbf2f9466195270 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7445802Z
+  Time since last request: 0.0011253 seconds.
+  importAddress: GUID: b70cfbbbaa12a5d44bdee75025d5b187 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_heavy_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b70cfbbbaa12a5d44bdee75025d5b187 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_heavy_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b70cfbbbaa12a5d44bdee75025d5b187' -> (Import Result ID: '08b9810d4a8a900e13e4421c43620d50') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3effa5a25553df716a5a16099de0dfb7 DependenciesID=279743cd472bc12c209b3e82faf28680 StaticDependenciesID=3d98e17357626908a0db72eba78d531e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7597787Z
+  Time since last request: 0.0010211 seconds.
+  importAddress: GUID: 7b288e2b3feed6949bd16cb14714739a - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7b288e2b3feed6949bd16cb14714739a - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7b288e2b3feed6949bd16cb14714739a' -> (Import Result ID: '5b43c7020ef596d675cbe4f8d9d9f9c0') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69b9e3eb22d121c7051d4841d96ed692 DependenciesID=2f59d6c91a0e3bed0eac959aa372bb8c StaticDependenciesID=0800b81ca91f8d267de5bbbc3e14c302 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7743239Z
+  Time since last request: 0.0006355 seconds.
+  importAddress: GUID: 0c998347c49e4d94e9666f2a3a379fb8 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMining_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0c998347c49e4d94e9666f2a3a379fb8 - Path: Assets/Au/kenney_impact-sounds/Audio/impactMining_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0c998347c49e4d94e9666f2a3a379fb8' -> (Import Result ID: 'f8ddcad10bcc5af094081fcba516424a') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d2a9cade8ab95e60df601d382c1b194 DependenciesID=38c7fd8d030dce99480ef0a22e767ad2 StaticDependenciesID=0aefb0bef11aa3821bdacc272a62487b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.7880279Z
+  Time since last request: 0.0009756 seconds.
+  importAddress: GUID: fa56a3971f4c4e043b7d67fe2cc2964a - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_medium_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fa56a3971f4c4e043b7d67fe2cc2964a - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_medium_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fa56a3971f4c4e043b7d67fe2cc2964a' -> (Import Result ID: '4b273ddb5d10fc0c32337fe9a2cbe212') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=890428a7892b12c8a5b598bb6aa0db00 DependenciesID=6ad9f5bd19a6ab0ca14ccf1e98dbf061 StaticDependenciesID=5decc415c22af0349418eccd2b4be7df 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8005406Z
+  Time since last request: 0.0009116 seconds.
+  importAddress: GUID: 59557c8a0d4e61e4aa2498a618ad7e6c - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 59557c8a0d4e61e4aa2498a618ad7e6c - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_heavy_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 59557c8a0d4e61e4aa2498a618ad7e6c' -> (Import Result ID: 'bd31a7d8a5b9418a465c01d3433ac85a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97542261b3a4949a35c1fd0e6172d05b DependenciesID=c5f43e9c84af37d02c06c9fc4e0fe417 StaticDependenciesID=9b3c5a9ba7ef0a75a0f849ab10e1748c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.813886Z
+  Time since last request: 0.000959 seconds.
+  importAddress: GUID: 2fad5e7bb58cc2d49ab2d83b57df9c75 - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_medium_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2fad5e7bb58cc2d49ab2d83b57df9c75 - Path: Assets/Au/kenney_impact-sounds/Audio/impactSoft_medium_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2fad5e7bb58cc2d49ab2d83b57df9c75' -> (Import Result ID: '4be8e0fdd75706fab66af114c5a36181') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16afd0e42037c7c1fe41bbffc7648467 DependenciesID=73daa6b7a93b369a81ccee24196a72e9 StaticDependenciesID=409b7b1627ea2664a374f3cb64969845 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8263361Z
+  Time since last request: 0.0007242 seconds.
+  importAddress: GUID: ef15d23c6d039d443bc557207c45d058 - Path: Assets/Au/kenney_impact-sounds/Audio/impactBell_heavy_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ef15d23c6d039d443bc557207c45d058 - Path: Assets/Au/kenney_impact-sounds/Audio/impactBell_heavy_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ef15d23c6d039d443bc557207c45d058' -> (Import Result ID: '77bfa07986e38dd827ac4b1b31c3a6c4') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c63be2eb8505384d20ede35d87ee7c7 DependenciesID=fc31ea0c3d16445730567c685ab87ce6 StaticDependenciesID=cc58917206182a64be06b911e3a64a56 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8403238Z
+  Time since last request: 0.0012011 seconds.
+  importAddress: GUID: 5c82959a7b758304c9277feb1f84c6ef - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_snow_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5c82959a7b758304c9277feb1f84c6ef - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_snow_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5c82959a7b758304c9277feb1f84c6ef' -> (Import Result ID: '59da468da2e1f76e54bdb41e797d1bc1') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4da62f90f1978e93a96dd085734ba77c DependenciesID=7d774cac138acccc653e58e70c7b0fc9 StaticDependenciesID=a92571a450ae9c6150af82883314133d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8527144Z
+  Time since last request: 0.0007484 seconds.
+  importAddress: GUID: a283c2b9f0a7b88438335f3c9e8313ba - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_light_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a283c2b9f0a7b88438335f3c9e8313ba - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_light_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a283c2b9f0a7b88438335f3c9e8313ba' -> (Import Result ID: 'feda6b3ddbe2e326a50589e753654632') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c456d7c297101c370b1abcfb3d321f1 DependenciesID=df0015ef2aee89963761d6dbf83db166 StaticDependenciesID=1abebc199bd808b3a194f5dda5070db6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8639182Z
+  Time since last request: 0.0007115 seconds.
+  importAddress: GUID: b4444cfa5e8d9bf48a3132ecd0649ffb - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_heavy_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b4444cfa5e8d9bf48a3132ecd0649ffb - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_heavy_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b4444cfa5e8d9bf48a3132ecd0649ffb' -> (Import Result ID: '555efe41d527732541738fcca5650a6f') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fcf7301aa8542bff53af622a9f281ee DependenciesID=8b6e1432feed4ded528e4d5b11683e01 StaticDependenciesID=2984ab7b977f6ee9746410223aef1da6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8767305Z
+  Time since last request: 0.0007509 seconds.
+  importAddress: GUID: f3a4f019abf6fbe409219e48f7fc1c58 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_snow_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f3a4f019abf6fbe409219e48f7fc1c58 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_snow_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f3a4f019abf6fbe409219e48f7fc1c58' -> (Import Result ID: 'e9ae6b6c374d9e257a686ad69741b4da') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=949533a0f29ea9aff2050f8414d46a3e DependenciesID=0dcbd9aa5940de26bc0ef54ce34ada18 StaticDependenciesID=c2eebad7b18b193362bf96597e4c5f8e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.8887492Z
+  Time since last request: 0.0007013 seconds.
+  importAddress: GUID: b12e79a754867414592ed554bd6f4926 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_medium_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b12e79a754867414592ed554bd6f4926 - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_medium_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b12e79a754867414592ed554bd6f4926' -> (Import Result ID: '2928a09daa356f0f5d6361bd8dfe904d') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2056017257bf6ad96a94a526bd5cfdaa DependenciesID=c27a74ef1db04eda4ab8283b209cf697 StaticDependenciesID=424cc9151067175adf0f0ce0726c1271 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9026916Z
+  Time since last request: 0.0008096 seconds.
+  importAddress: GUID: 74a003b8f2c96434ba4ad01aff655a8d - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_light_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 74a003b8f2c96434ba4ad01aff655a8d - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_light_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 74a003b8f2c96434ba4ad01aff655a8d' -> (Import Result ID: '561eb9df8dc602a1f5c8b2e1eaef6789') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e778f03f49a3d409b9f5f04108378f5 DependenciesID=685ac3b4ebd5c02afb5bfee6896cfc10 StaticDependenciesID=1ae328f227ab21874323be1a9fe91fae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9144618Z
+  Time since last request: 0.0008043 seconds.
+  importAddress: GUID: 83e85d471cb6fc04b8c9347abd855d8c - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83e85d471cb6fc04b8c9347abd855d8c - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83e85d471cb6fc04b8c9347abd855d8c' -> (Import Result ID: 'e547bdc71ce9a24ad77929c8c2e95a95') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e63250cecc98e9ebf5b2fc1884ad637f DependenciesID=23047235dbf3d6cabc0282611d4512a8 StaticDependenciesID=67933ea082cbe9ea76e33e0136acf06d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9262227Z
+  Time since last request: 0.0007985 seconds.
+  importAddress: GUID: a9de06dd0a9af384e9638957b087e00e - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_heavy_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a9de06dd0a9af384e9638957b087e00e - Path: Assets/Au/kenney_impact-sounds/Audio/impactWood_heavy_004.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a9de06dd0a9af384e9638957b087e00e' -> (Import Result ID: '0d9d721ae6b5f83aab9b558242c95401') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d969edf4956e433e92e6010292f9c85c DependenciesID=f5143be093558516a3273f6582222d0b StaticDependenciesID=99e3cafb8496fcb8656d8f8ff030584f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9381709Z
+  Time since last request: 0.0012883 seconds.
+  importAddress: GUID: fe243afaaef56694e802c8aa7ab8ca96 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fe243afaaef56694e802c8aa7ab8ca96 - Path: Assets/Au/kenney_impact-sounds/Audio/footstep_concrete_000.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fe243afaaef56694e802c8aa7ab8ca96' -> (Import Result ID: 'e965b7d14ec3aa4780a763c286669df6') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5ddc222ee9853f31aeb35b7d38b35e6 DependenciesID=b810d58db50cd2b0cadc5b659f7b9821 StaticDependenciesID=e5deb7c726a5828864d884d599da9b33 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9494814Z
+  Time since last request: 0.0005646 seconds.
+  importAddress: GUID: d01cd719422be9c4180fa2cb470ca615 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d01cd719422be9c4180fa2cb470ca615 - Path: Assets/Au/kenney_impact-sounds/Audio/impactPunch_medium_002.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d01cd719422be9c4180fa2cb470ca615' -> (Import Result ID: 'd776814e28e76cfdac30122af74a9e7c') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39845de9bf68552a76a0ae0a0079d27f DependenciesID=d0d51c43327f0973b1adeb1f008da5dc StaticDependenciesID=f36973ac441fdd45998584caf5f513d0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9635236Z
+  Time since last request: 0.0007212 seconds.
+  importAddress: GUID: ad8d86e93b7b80944a0054620ec7ec5d - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ad8d86e93b7b80944a0054620ec7ec5d - Path: Assets/Au/kenney_impact-sounds/Audio/impactPlate_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ad8d86e93b7b80944a0054620ec7ec5d' -> (Import Result ID: 'eb46128636b02f297bedc1c334477a97') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1843e562baaca4db5434928909ea4cbd DependenciesID=74ae207d8e1b8256a5dac025a4581854 StaticDependenciesID=a1102664b39c3e2aef7c237b8b178f7e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:37.9895259Z
+  Time since last request: 0.0113423 seconds.
+  importAddress: GUID: 94aed33db4c00464688f0af36c99aebd - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_heavy_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 94aed33db4c00464688f0af36c99aebd - Path: Assets/Au/kenney_impact-sounds/Audio/impactGlass_heavy_003.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 94aed33db4c00464688f0af36c99aebd' -> (Import Result ID: '733ce889ce6fb46748cdec140aa214ed') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55d0fcd6c707b17fc4932ea945fa9839 DependenciesID=e2fb2515a71a610e10a2f3ed901c2b52 StaticDependenciesID=004af329b599603afb1b6b6fc87a9d05 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T21:27:46.7161284Z
+  Time since last request: 8.7152929 seconds.
+  importAddress: GUID: 90b65b00acea0014e92b57c2b11f6747 - Path: Assets/Audio/kenney_impact-sounds/Audio/impactPlank_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 90b65b00acea0014e92b57c2b11f6747 - Path: Assets/Audio/kenney_impact-sounds/Audio/impactPlank_medium_001.ogg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 90b65b00acea0014e92b57c2b11f6747' -> (Import Result ID: '227cba5af944d0aa0fbdae1f12dbe678') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f1ba05bdfcf31c2d0e450fdf7e424b9 DependenciesID=76f5059f6831bacd8d12d3e0e5cf3640 StaticDependenciesID=8f891c0e7998411799d93894dc10ff5f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.11 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.706 seconds
+Domain Reload Profiling: 1377ms
+	BeginReloadAssembly (256ms)
+		DisableScriptedObjects (4ms)
+		CreateAndSetChildDomain (36ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (70ms)
+	LoadAllAssembliesAndSetupDomain (327ms)
+		LoadAssemblies (384ms)
+		AnalyzeDomain (16ms)
+			TypeCache.Refresh (7ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (707ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (65ms)
+			ProcessInitializeOnLoadAttributes (231ms)
+			ProcessInitializeOnLoadMethodAttributes (190ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6820 unused Assets / (6.3 MB). Loaded Objects now: 7708.
+Memory consumption went from 329.2 MB to 322.8 MB.
+Total: 7.583200 ms (FindLiveObjects: 0.559000 ms CreateObjectMapping: 1.254000 ms MarkObjects: 3.717400 ms  DeleteObjects: 2.051400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.78 ms, found 4 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.7 MB). Loaded Objects now: 7708.
+Memory consumption went from 326.9 MB to 324.2 MB.
+Total: 5.921500 ms (FindLiveObjects: 0.467200 ms CreateObjectMapping: 0.708000 ms MarkObjects: 4.351100 ms  DeleteObjects: 0.393500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.10 ms, found 4 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.7 MB). Loaded Objects now: 7708.
+Memory consumption went from 329.4 MB to 326.7 MB.
+Total: 5.491200 ms (FindLiveObjects: 0.391100 ms CreateObjectMapping: 0.631200 ms MarkObjects: 4.016200 ms  DeleteObjects: 0.451100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.91 ms, found 4 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.7 MB). Loaded Objects now: 7708.
+Memory consumption went from 331.9 MB to 329.3 MB.
+Total: 7.428700 ms (FindLiveObjects: 0.513800 ms CreateObjectMapping: 0.842600 ms MarkObjects: 5.428300 ms  DeleteObjects: 0.642600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -1,0 +1,448 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-PC" at "2026-12-22T19:50:49.3753471Z"
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'zh' Physical Memory: 32590 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-22T19:50:49Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 23936, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              de35ec263d8d4d0fac590155a71ac206
+  Correlation Id:          1801d5fcec29999740cf0677070790f3
+  External correlation Id: 8526902143636040933
+  Machine Id:              qAUmJwRdkPseiJv0dXCRGfsbbJg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-PC" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-PC-notifications" at "2026-12-22T19:50:49.4239285Z"
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+E:\Unity\Hub\6000.5.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+62307
+-parentPid
+38660
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+89ad2a2e-0b6d-4fec-87b8-ab29c12e15b2
+-analyticsLocalProjectId
+8f4225fc78c5aaf408ac96ef7a56e183
+-licensingIpc
+LicenseClient-PC
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+9
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project
+C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [24656]  Target information:
+
+Player connection [24656]  * "[IP] 100.65.112.158 [Port] 0 [Flags] 2 [Guid] 2702474581 [EditorId] 2702474581 [Version] 1048832 [Id] WindowsEditor(7,SK-20260904EYVR) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24656] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [24656] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.50 ms, found 4 plugins.
+Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
+[Subsystems] Discovering subsystems at path E:/Unity/Hub/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/PC/OneDrive - Abertay University/CMP112-Game Project/Unity/Individual Project/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 5060 Ti (ID=0x2d04)
+    Vendor:          NVIDIA
+    VRAM:            7891 MB
+    App VRAM Budget: 7123 MB
+    Driver:          32.0.16.1692
+Initialize mono
+Mono path[0] = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/Managed'
+Mono path[1] = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'E:/Unity/Hub/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56040
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: E:/Unity/Hub/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004305 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.254 seconds
+Domain Reload Profiling: 687ms
+	BeginReloadAssembly (117ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (198ms)
+		LoadAssemblies (115ms)
+		AnalyzeDomain (147ms)
+			TypeCache.Refresh (145ms)
+				TypeCache.ScanAssembly (135ms)
+	FinalizeReload (255ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (65ms)
+			ProcessInitializeOnLoadAttributes (70ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5774142022847-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 3: URL rejected: Malformed input to a URL function
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.551 seconds
+Domain Reload Profiling: 1204ms
+	BeginReloadAssembly (127ms)
+		DisableScriptedObjects (3ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (461ms)
+		LoadAssemblies (254ms)
+		AnalyzeDomain (193ms)
+			TypeCache.Refresh (126ms)
+				TypeCache.ScanAssembly (115ms)
+			BuildScriptInfoCaches (59ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (552ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (63ms)
+			ProcessInitializeOnLoadAttributes (222ms)
+			ProcessInitializeOnLoadMethodAttributes (87ms)
+			AfterProcessingInitializeOnLoad (4ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 6821 unused Assets / (6.2 MB). Loaded Objects now: 7660.
+Memory consumption went from 329.2 MB to 323.0 MB.
+Total: 6.900100 ms (FindLiveObjects: 0.483200 ms CreateObjectMapping: 1.461800 ms MarkObjects: 3.247700 ms  DeleteObjects: 1.705800 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.7 MB). Loaded Objects now: 7660.
+Memory consumption went from 321.7 MB to 319.1 MB.
+Total: 4.362000 ms (FindLiveObjects: 0.259000 ms CreateObjectMapping: 0.743400 ms MarkObjects: 3.116800 ms  DeleteObjects: 0.241500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:47.9530615Z
+  Time since last request: 15714.75625629999922 seconds.
+  importAddress: GUID: 6e39c284e0acf3d428212825aa63b692 - Path: Assets/Model/Character/EnemyAnimation.fbx - Importer: PreviewImporter
+Importing 'GUID: 6e39c284e0acf3d428212825aa63b692 - Path: Assets/Model/Character/EnemyAnimation.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6e39c284e0acf3d428212825aa63b692' -> (Import Result ID: '5ac39d4f7879813d95f94aa02a1213f5') in 0.394 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35a072cadb6bd353e9e99a2a10ae81d6 DependenciesID=aee7c762d3304b48be8b4035930523ec StaticDependenciesID=9fda60444feb50235196e5aa6769cad8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 191
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:48.3587701Z
+  Time since last request: 0.000027 seconds.
+  importAddress: GUID: f7a606fca39b6244f95ba74a842de629 - Path: Assets/Model/Character/colormap.png - Importer: PreviewImporter
+Importing 'GUID: f7a606fca39b6244f95ba74a842de629 - Path: Assets/Model/Character/colormap.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f7a606fca39b6244f95ba74a842de629' -> (Import Result ID: 'cbd89599048509085cd6062587c6b727') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=154e6bdccd959e9b090369fa0657e3a4 DependenciesID=480738dbbba3f93ead39acd2aff8af8d StaticDependenciesID=82ca0d2ff7241da0b88700132851dec7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:48.9321398Z
+  Time since last request: 0.5562099 seconds.
+  importAddress: GUID: 6e39c284e0acf3d428212825aa63b692 - Path: Assets/Model/Character/EnemyAnimation.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6e39c284e0acf3d428212825aa63b692 - Path: Assets/Model/Character/EnemyAnimation.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6e39c284e0acf3d428212825aa63b692' -> (Import Result ID: '57c9fb840845934e161f82b5646fab2a') in 0.104 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0681eb25da352e7474baedc174fc92fd DependenciesID=eb77c6d0aeb265a0b68a88aaf4a19f9c StaticDependenciesID=bbf97572c9555e9e7e92138b3366c9e5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 187
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:49.0427856Z
+  Time since last request: 0.000065 seconds.
+  importAddress: GUID: f7a606fca39b6244f95ba74a842de629 - Path: Assets/Model/Character/colormap.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f7a606fca39b6244f95ba74a842de629 - Path: Assets/Model/Character/colormap.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f7a606fca39b6244f95ba74a842de629' -> (Import Result ID: '889e281668d15b536a16e4b9a2d4b63b') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63afb3fcb65a29ef0ca8be22f8de37d9 DependenciesID=71ca022ed7147a1aee3157d4914e19a3 StaticDependenciesID=1e4a06dcabb1547dddb259e717ef1785 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.01 ms, found 4 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.7 MB). Loaded Objects now: 7789.
+Memory consumption went from 355.7 MB to 353.1 MB.
+Total: 5.443300 ms (FindLiveObjects: 0.357800 ms CreateObjectMapping: 0.602000 ms MarkObjects: 4.199200 ms  DeleteObjects: 0.283400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:55.1604148Z
+  Time since last request: 6.0849541 seconds.
+  importAddress: GUID: d05351e6e2a8cbb40bdaf531ea02e88e - Path: Assets/Model/Character/PlayerAnimation.fbx - Importer: PreviewImporter
+Importing 'GUID: d05351e6e2a8cbb40bdaf531ea02e88e - Path: Assets/Model/Character/PlayerAnimation.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d05351e6e2a8cbb40bdaf531ea02e88e' -> (Import Result ID: '83f8413d9465e03767e33fca55331a1c') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8bb4d597a6798b38ba7150223391ddb1 DependenciesID=e8163c891aeef37c548e453b566b70f1 StaticDependenciesID=0d822cbfc6f587778963f143b9b7612a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 195
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:56.1446307Z
+  Time since last request: 0.9416613 seconds.
+  importAddress: GUID: dd325bce6d27d4b4bb57dea81df98bff - Path: Assets/Model/Character/colormap.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: dd325bce6d27d4b4bb57dea81df98bff - Path: Assets/Model/Character/colormap.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: dd325bce6d27d4b4bb57dea81df98bff' -> (Import Result ID: 'f16387b90a4047e4022a0119c7a35fd1') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d4016ea004be361b3a8b79d072ab9a9 DependenciesID=f8313a3c91b065e05496c1f68b9eb7c7 StaticDependenciesID=0bf19282e94635fb805f105e4af53d9a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.61 ms, found 4 plugins.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (2.7 MB). Loaded Objects now: 7789.
+Memory consumption went from 355.8 MB to 353.1 MB.
+Total: 7.192400 ms (FindLiveObjects: 0.444200 ms CreateObjectMapping: 0.873100 ms MarkObjects: 5.375000 ms  DeleteObjects: 0.499200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:58.7508307Z
+  Time since last request: 2.5917929 seconds.
+  importAddress: GUID: 613b902f5f617fb488fc528de4c63b56 - Path: Assets/Model/kenney_mini-characters/Preview.png - Importer: PreviewImporter
+Importing 'GUID: 613b902f5f617fb488fc528de4c63b56 - Path: Assets/Model/kenney_mini-characters/Preview.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 613b902f5f617fb488fc528de4c63b56' -> (Import Result ID: '23d0aafd736eefbca00fced03cb3bf18') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5db7646208327b998becb9e15ec848a7 DependenciesID=a6b2edf7559d11fd4bf8ee01723d5653 StaticDependenciesID=9e6797063cbfa6ac54ae7558fffc4051 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:51:59.7796522Z
+  Time since last request: 1.0151783 seconds.
+  importAddress: GUID: 72d8d46eb0d3f5d4fbfe977b21c8f8e7 - Path: Assets/Model/kenney_mini-characters/Models - Importer: PreviewImporter
+Importing 'GUID: 72d8d46eb0d3f5d4fbfe977b21c8f8e7 - Path: Assets/Model/kenney_mini-characters/Models - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 72d8d46eb0d3f5d4fbfe977b21c8f8e7' -> (Import Result ID: 'd2bd596bf5b6b22336d6c63e58bdd228') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=788746d2707f1e68f1c5cb674779db40 DependenciesID=a70e2309bcb1d4bbd71d57be39aef32c StaticDependenciesID=b97393f6a218d26b449dfd6993bd1d7e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:00.8353021Z
+  Time since last request: 1.0477295 seconds.
+  importAddress: GUID: dbaf3aea5289da042a797e826f94d8ea - Path: Assets/Model/kenney_mini-characters/Models/OBJ format - Importer: PreviewImporter
+Importing 'GUID: dbaf3aea5289da042a797e826f94d8ea - Path: Assets/Model/kenney_mini-characters/Models/OBJ format - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: dbaf3aea5289da042a797e826f94d8ea' -> (Import Result ID: '6e88fb36bcd33fbf3e275ecfd734c5e3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff77fdf47232e52a3f3ccf2205e630c5 DependenciesID=def8c2575766465e4266d41551b5b508 StaticDependenciesID=53ce57dc3cf3533498ba8cfc225ddb8d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:00.9117048Z
+  Time since last request: 0.0685607 seconds.
+  importAddress: GUID: 2514c625c06ac384baf6c73edddd5caa - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-cane.obj - Importer: PreviewImporter
+Importing 'GUID: 2514c625c06ac384baf6c73edddd5caa - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-cane.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2514c625c06ac384baf6c73edddd5caa' -> (Import Result ID: '16f7e6de4829435fc7d7c0465d5d5ec1') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fac82e9112a70048586819eddac0e49a DependenciesID=6ec75ac9ced05fa65d2ab253f583aa95 StaticDependenciesID=4a358ca4cb29005e2dd04002b4224b7c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:00.9632633Z
+  Time since last request: 0.000025 seconds.
+  importAddress: GUID: 2e31be4b9ddb8dc479f907210b1d27de - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-a.obj - Importer: PreviewImporter
+Importing 'GUID: 2e31be4b9ddb8dc479f907210b1d27de - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-a.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2e31be4b9ddb8dc479f907210b1d27de' -> (Import Result ID: '126dc91a8ad479a98f443040309ab147') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04e09c0ca01ceff57586fb302d8c6be0 DependenciesID=0f211034589be8ccb0599505d2aa3ac3 StaticDependenciesID=b6c63685fa65b89ee0df764c9edee763 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.0075545Z
+  Time since last request: 0.0003085 seconds.
+  importAddress: GUID: 8bef0ddd45f8fe941a1eef2713cbb83f - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-crutch.obj - Importer: PreviewImporter
+Importing 'GUID: 8bef0ddd45f8fe941a1eef2713cbb83f - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-crutch.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8bef0ddd45f8fe941a1eef2713cbb83f' -> (Import Result ID: 'a9dd6581f5fabe5bbf28432a9ad6e722') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b893ecbfb7e7d4caad069a6d946c93b5 DependenciesID=bdcdd8a5debf77b24d43a4f85f731f75 StaticDependenciesID=d89450a97be540854ef4a0d363e7a6e6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.0535259Z
+  Time since last request: 0.0002983 seconds.
+  importAddress: GUID: 39bccca4945a6a340838751427c453c1 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-mask.obj - Importer: PreviewImporter
+Importing 'GUID: 39bccca4945a6a340838751427c453c1 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-mask.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 39bccca4945a6a340838751427c453c1' -> (Import Result ID: '42b43a9c71c202ac21d25720841b6b4a') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5faf1c1f7a93eb460ee6018e5ff44640 DependenciesID=0b8c97f4649a34b8a3c5599306a43c7b StaticDependenciesID=990d8a6fb8ee1117b207648fc824cc6e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.0861Z
+  Time since last request: 0.0003787 seconds.
+  importAddress: GUID: ccd274d8e49552e4894ae1b89fa156f7 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-d.obj - Importer: PreviewImporter
+Importing 'GUID: ccd274d8e49552e4894ae1b89fa156f7 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-d.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ccd274d8e49552e4894ae1b89fa156f7' -> (Import Result ID: 'f92cc7455e87c2d7a48d477747506c19') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c25d22e23855e5f7eb9fb2a978767eef DependenciesID=d76006665e8899aa2198d3f8dcb5b70c StaticDependenciesID=030a84470a9231330c603b8da1fce619 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.1303405Z
+  Time since last request: 0.0001772 seconds.
+  importAddress: GUID: 9b1ec732a501ed6489437e7335556e28 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-alien.obj - Importer: PreviewImporter
+Importing 'GUID: 9b1ec732a501ed6489437e7335556e28 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-alien.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9b1ec732a501ed6489437e7335556e28' -> (Import Result ID: '7b68695a98112e4dee20ceb0a30a5d58') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a572cf346abbc2a969030a0058a51301 DependenciesID=edeba39ded6d9a057e17a6db24b4d6c4 StaticDependenciesID=e72b808d441ea2c55625f806e05c1ed2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.1668152Z
+  Time since last request: 0.0001737 seconds.
+  importAddress: GUID: b97fcc95161ab864d823d289bc61d2d1 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-cane-low-vision.obj - Importer: PreviewImporter
+Importing 'GUID: b97fcc95161ab864d823d289bc61d2d1 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-cane-low-vision.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b97fcc95161ab864d823d289bc61d2d1' -> (Import Result ID: '2704c694c8bf008b315fc3126603b15c') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e0e28af0eda4d2dd5b9865c3634c8ba DependenciesID=969f4f627c670133faaa33f75d59ae26 StaticDependenciesID=332503d60452b3abec8b339e02f9c05f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.1958516Z
+  Time since last request: 0.0001639 seconds.
+  importAddress: GUID: 189a7b43268af82468e27ab627f9e723 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-sunglasses.obj - Importer: PreviewImporter
+Importing 'GUID: 189a7b43268af82468e27ab627f9e723 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-sunglasses.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 189a7b43268af82468e27ab627f9e723' -> (Import Result ID: 'd74023def862d40aadf994fa0d7fe076') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=989d4c3b50181cd27ba70db3bbbe2f66 DependenciesID=0738b2670af4a2a044234d073eee4059 StaticDependenciesID=67c80c97667f8f0fd3657afcf015b889 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.2252359Z
+  Time since last request: 0.0001636 seconds.
+  importAddress: GUID: f7732a432ab35974396915f3fbb849e9 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-c.obj - Importer: PreviewImporter
+Importing 'GUID: f7732a432ab35974396915f3fbb849e9 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-c.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f7732a432ab35974396915f3fbb849e9' -> (Import Result ID: 'd32970e0359aa36594862236f6718338') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c959d59c680c0a08b705d483ab40a70c DependenciesID=c1a7762b7925429a87cae51dc2add7e2 StaticDependenciesID=5bf348f1efee48739ee59d1b3737a530 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.2618745Z
+  Time since last request: 0.0001671 seconds.
+  importAddress: GUID: 8454d2a7adf639f49b81d8944f28723c - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-b.obj - Importer: PreviewImporter
+Importing 'GUID: 8454d2a7adf639f49b81d8944f28723c - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/character-female-b.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8454d2a7adf639f49b81d8944f28723c' -> (Import Result ID: '021455b9f986e679843905ab0ea10bd7') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96d46097d31efcbe34331957d5d11abd DependenciesID=937f8539ed7b3021cdb26123c1d6360f StaticDependenciesID=6b178ed55e79fdc3a6b0cd1be14d6a33 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.3012664Z
+  Time since last request: 0.0001678 seconds.
+  importAddress: GUID: b09018dbb4a1aa44d89552ccbba8718d - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-glasses.obj - Importer: PreviewImporter
+Importing 'GUID: b09018dbb4a1aa44d89552ccbba8718d - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid-glasses.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b09018dbb4a1aa44d89552ccbba8718d' -> (Import Result ID: '9b77c31ba1d37738835d358cbb006aaa') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f47d63a0eec10d19538825be424814d DependenciesID=79f850ad04feb5bf7b86991ff6b9d78a StaticDependenciesID=4af376b0b20f4fd1d3b29ed6391e0a53 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:01.3339445Z
+  Time since last request: 0.000295 seconds.
+  importAddress: GUID: a5883ddd8fd841f4f99e7fb622608f31 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid_hearing.obj - Importer: PreviewImporter
+Importing 'GUID: a5883ddd8fd841f4f99e7fb622608f31 - Path: Assets/Model/kenney_mini-characters/Models/OBJ format/aid_hearing.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a5883ddd8fd841f4f99e7fb622608f31' -> (Import Result ID: '6ccea8c6761006acce32727cac3837e6') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53cf63f63049b7171ab8cc6eee0efab4 DependenciesID=5f5a132cacd195aaa6f8eec369614731 StaticDependenciesID=14d8b9cea8368f2eb713a1f56becfb45 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-22T19:52:32.4864215Z
+  Time since last request: 31.1218516 seconds.
+  importAddress: GUID: efc6a30bb2f312e4584aac209bedd5e0 - Path: Assets/Materials/Player/colormap.001.mat - Importer: PreviewImporter
+Importing 'GUID: efc6a30bb2f312e4584aac209bedd5e0 - Path: Assets/Materials/Player/colormap.001.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: efc6a30bb2f312e4584aac209bedd5e0' -> (Import Result ID: '2fc77254ad3ee31a16401c1de11eeb25') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64fb7c54fe70ed277842136ae3fade51 DependenciesID=318b12e1dcbcf5cdcc0f761c95d1656d StaticDependenciesID=712230b87be80bb7b7857faadce5ebc8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

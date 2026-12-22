@@ -1,0 +1,33 @@
+[2026-12-20T21:53:16.471Z][INFO] Command-line: E:\\Unity\\Hub\\6000.5.3f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 4280 --ipc-path Unity-Upm-4280 -l 2 --log-file 'C:\\Users\\PC\\OneDrive - Abertay University\\CMP112-Game Project\\Unity\\Individual Project/Logs/upm.log'
+[2026-12-20T21:53:16.521Z][INFO] IPC server started (IPC path=Unity-Upm-4280).
+[2026-12-20T21:53:16.521Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-4280.
+[2026-12-20T21:53:17.929Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:53:18.037Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:53:18.045Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-20T21:53:18.056Z][INFO] config:project:get-registries --> 200 (11 ms)
+[2026-12-20T21:53:18.098Z][INFO] project:list-packages --> 200 (169 ms)
+[2026-12-20T21:53:18.282Z][INFO] project:list-packages --> 200 (245 ms)
+[2026-12-20T21:56:50.701Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:56:50.716Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:56:50.810Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:56:50.825Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-20T21:56:50.853Z][INFO] config:project:get-registries --> 200 (28 ms)
+[2026-12-20T21:56:51.033Z][INFO] project:list-packages --> 200 (332 ms)
+[2026-12-20T21:56:51.034Z][INFO] project:list-packages --> 200 (318 ms)
+[2026-12-20T21:56:51.117Z][INFO] project:list-packages --> 200 (307 ms)
+[2026-12-20T22:01:35.454Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T22:01:35.569Z][INFO] project:list-packages --> 200 (115 ms)
+[2026-12-20T22:01:41.139Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T22:01:41.302Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-20T22:01:41.308Z][INFO] project:list-packages --> 200 (169 ms)
+[2026-12-20T22:01:41.310Z][INFO] config:project:get-registries --> 200 (8 ms)

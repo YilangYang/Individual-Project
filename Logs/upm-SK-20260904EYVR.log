@@ -1,0 +1,19 @@
+[2026-12-20T21:44:19.970Z][INFO] Command-line: E:\\Unity\\Hub\\6000.5.3f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 26492 --ipc-path Unity-Upm-26492 -l 2 --log-file 'C:\\Users\\PC\\OneDrive - Abertay University\\CMP112-Game Project\\Unity\\Individual Project/Logs/upm.log'
+[2026-12-20T21:44:19.999Z][INFO] IPC server started (IPC path=Unity-Upm-26492).
+[2026-12-20T21:44:19.999Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-26492.
+[2026-12-20T21:45:01.085Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:45:01.192Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T21:45:01.206Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-20T21:45:02.238Z][INFO] config:project:get-registries --> 200 (1032 ms)
+[2026-12-20T21:45:04.846Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-20T21:45:11.557Z][INFO] project:list-packages --> 200 (10473 ms)
+[2026-12-20T21:45:12.344Z][INFO] project:list-packages --> 200 (11152 ms)
+[2026-12-20T21:45:12.707Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.4].
+[2026-12-20T21:45:12.707Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.29].
+[2026-12-20T21:45:12.707Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-12-20T21:45:12.708Z][INFO] project:resolve-packages --> 200 (7862 ms)
+[2026-12-20T21:46:48.135Z][INFO] Shutting down UnityPackageManager.exe: parent process [26492] is no longer running.

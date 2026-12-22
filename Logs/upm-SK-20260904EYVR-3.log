@@ -1,0 +1,13 @@
+[2026-12-20T22:57:43.624Z][INFO] Command-line: E:\\Unity\\Hub\\6000.5.3f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 2892 --ipc-path Unity-Upm-2892 -l 2 --log-file 'C:\\Users\\PC\\OneDrive - Abertay University\\CMP112-Game Project\\Unity\\Individual Project/Logs/upm.log'
+[2026-12-20T22:57:43.651Z][INFO] IPC server started (IPC path=Unity-Upm-2892).
+[2026-12-20T22:57:43.652Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-2892.
+[2026-12-20T22:57:45.129Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T22:57:45.233Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T22:57:45.241Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-20T22:57:45.249Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-20T22:57:45.289Z][INFO] project:list-packages --> 200 (160 ms)
+[2026-12-20T22:57:45.456Z][INFO] project:list-packages --> 200 (223 ms)
+[2026-12-20T22:57:48.698Z][INFO] Shutting down UnityPackageManager.exe: parent process [2892] is no longer running.
