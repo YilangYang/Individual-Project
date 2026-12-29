@@ -8,8 +8,8 @@ public class BoxPickUp : MonoBehaviour
         {
             PlayerMovement playerMovement = other.GetComponent<PlayerMovement>(); //declare the playerMovement script and change the number inside
             playerMovement.Collection_PickUp++;
-            playerMovement.SetCountText();
-            gameObject.SetActive(false);
+            playerMovement.SetCountText(); //use the function of PlayerMovement script to fresh the text
+            gameObject.SetActive(false); //hide current object
         }
     }
 }

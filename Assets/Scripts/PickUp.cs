@@ -11,7 +11,7 @@ public class PickUp : MonoBehaviour
             Gun.SetActive(true);
             PlayerMovement playerMovement = other.GetComponent<PlayerMovement>(); //declare the playerMovement script and change the bool inside
             playerMovement.equipGun = true;
-            gameObject.SetActive(false);
+            gameObject.SetActive(false); //hide current object
         }
     }
 }

@@ -31,10 +31,10 @@ public class PlayerMovement : MonoBehaviour
 
     void Start()
     {
-        source = GetComponent<AudioSource>();
-        SetCountText();
+        source = GetComponent<AudioSource>(); //connect AudioSource component
+        SetCountText(); //initialize the text of Count and Health
         SetHealthText();
-        if(gameover==false)
+        if(gameover==false) //when push the Restart button, the time freeze will cancel
         {
             Time.timeScale = 1f;
         }
@@ -42,7 +42,7 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (Input.GetKey(KeyCode.W))
+        if (Input.GetKey(KeyCode.W)) //contorl the front and back movement of player
         {
             RB.linearVelocity = transform.forward * front_speed * Time.deltaTime;
         }
@@ -52,18 +52,17 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
     void Update()
     {
-        if(Player_Health<=0 || win == true)
+        if(Player_Health<=0 || win == true) //detect if reach the GameOver condition
         {
             if(gameover==false)
             {
-                gameover = true;
+                gameover = true; //avoid continue detecting when GameOver Screen has shown
                 GameOver();
             }
         }
-        if (Input.GetKeyDown(KeyCode.W))
+        if (Input.GetKeyDown(KeyCode.W)) //play each animation when player move
         {
             animator.SetTrigger("Walk");
             animator.ResetTrigger("idle");
@@ -85,7 +84,7 @@ public class PlayerMovement : MonoBehaviour
             animator.ResetTrigger("Walk");
             animator.SetTrigger("idle");
         }
-        if (Input.GetKey(KeyCode.A))
+        if (Input.GetKey(KeyCode.A)) //rotate the player and camera with A and D
         {
             playerTransform.Rotate(0, -beside_speed * Time.deltaTime, 0);
         }
@@ -93,7 +92,7 @@ public class PlayerMovement : MonoBehaviour
         {
             playerTransform.Rotate(0, beside_speed * Time.deltaTime, 0);
         }
-        if (walking == true)
+        if (walking == true) //detcet if avaible to run
         {
             if (Input.GetKeyDown(KeyCode.LeftShift))
             {
@@ -106,30 +105,30 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            front_speed = previous_speed;
+            front_speed = previous_speed; //avoid infinite addition of front_speed
         }
         if(equipGun == true)
         {
-            if (Input.GetKeyDown(KeyCode.Space))
+            if (Input.GetKeyDown(KeyCode.Space)) //shooting script
             {
                 GameObject b = Instantiate(bullets, firePoint.position, firePoint.rotation);
                 Bullet bulletScript = b.GetComponent<Bullet>();
-                bulletScript.SetPlayer(this);
+                bulletScript.SetPlayer(this); //give a resouce to Bullet script that allow it to control the number(like Enemy_killed) in current script
                 Rigidbody rb_b = b.GetComponent<Rigidbody>();
-                rb_b.AddForce(firePoint.forward * 1000f);
+                rb_b.AddForce(firePoint.forward * 1000f); 
             }
         }
         if(Enemy_Killed!=0 || Collection_PickUp!=0) //detect if player get any points then open the door to next level
         {
             if (Door != null)
             {
-                source.PlayOneShot(DoorSound, 1.0f);
+                source.PlayOneShot(DoorSound, 1.0f); //play the sound for once
                 Destroy(Door);
             }
         }
     }
 
-    public void SetCountText()
+    public void SetCountText() //set text function
     {
         countText.text = "Enemy: " + Enemy_Killed.ToString() + "\nCollection: " + Collection_PickUp.ToString();
     }
@@ -139,7 +138,7 @@ public class PlayerMovement : MonoBehaviour
         HealthText.text = "Health: " + Player_Health.ToString();
     }
 
-    void GameOver()
+    void GameOver() //play the sound and run Setup function
     {
         source.PlayOneShot(GameOverSound, 1.0f);
         GameOverScript.Setup(Enemy_Killed, Collection_PickUp, win);

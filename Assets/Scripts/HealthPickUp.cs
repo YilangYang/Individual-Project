@@ -10,8 +10,8 @@ public class HealthPickUp : MonoBehaviour
             if(playerMovement.Player_Health<5) //only allow players to pick up Health if they are not full HP
             {
                 playerMovement.Player_Health++;
-                playerMovement.SetHealthText();
-                gameObject.SetActive(false);
+                playerMovement.SetHealthText();//use the function of PlayerMovement script to fresh the text
+                gameObject.SetActive(false); //hide the current object
             }
         }
     }

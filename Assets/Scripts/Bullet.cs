@@ -11,12 +11,12 @@ public class Bullet : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Enemy"))
+        if (other.gameObject.CompareTag("Enemy")) //detect if the bullet touch the Enemy
         {
-            other.gameObject.SetActive(false);
-            playerMovement.Enemy_Killed++;
+            other.gameObject.SetActive(false); //hide the Enemy that bullet touch
+            playerMovement.Enemy_Killed++; //change the number of PlayerMovement script and fresh the text
             playerMovement.SetCountText();
         }
-        Destroy(gameObject);
+        Destroy(gameObject); //destroy the bullet when it touch a collider whatever it is Enemy
     }
 }
